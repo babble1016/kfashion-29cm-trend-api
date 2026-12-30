@@ -28,6 +28,7 @@
     "usdRate": {
       "title": "KRW to USD Exchange Rate",
       "type": "number",
+      "description": "Exchange rate used to calculate approximate USD prices from KRW.",
       "default": 1400
     }
   },
