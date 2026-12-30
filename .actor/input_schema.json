@@ -1,0 +1,35 @@
+{
+  "title": "29CM Search Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keyword": {
+      "title": "Search Keyword",
+      "type": "string",
+      "description": "Korean or English keyword to search on 29CM (e.g., hoodie, bag, 니트).",
+      "default": "hoodie",
+      "editor": "textfield"
+    },
+    "maxItems": {
+      "title": "Max Products",
+      "type": "integer",
+      "description": "Maximum number of products to return (1–50).",
+      "default": 20,
+      "minimum": 1,
+      "maximum": 50
+    },
+    "sort": {
+      "title": "Sort Order",
+      "type": "string",
+      "description": "Sort order for 29CM search results.",
+      "default": "POPULAR",
+      "enum": ["POPULAR", "NEW", "PRICE_LOW", "PRICE_HIGH", "SALE_HIGH"]
+    },
+    "usdRate": {
+      "title": "KRW to USD Exchange Rate",
+      "type": "number",
+      "default": 1400
+    }
+  },
+  "required": ["keyword"]
+}

@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "29CM Product Search Output",
+  "properties": {
+    "products": {
+      "type": "string",
+      "title": "29CM Products Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

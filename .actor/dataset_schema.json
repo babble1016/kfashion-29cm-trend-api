@@ -1,0 +1,49 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "id": { "type": "integer" },
+      "name": { "type": "string" },
+      "brand": { "type": "string" },
+      "priceKrw": { "type": "integer" },
+      "normalPriceKrw": { "type": "integer" },
+      "priceUsdApprox": { "type": "number" },
+      "discountRatePct": { "type": "integer" },
+      "isPlusDelivery": { "type": "boolean" },
+      "imageUrl": { "type": "string" },
+      "productUrl": { "type": "string" },
+      "brandUrl": { "type": "string" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "29CM Products",
+      "transformation": {
+        "fields": [
+          "id",
+          "brand",
+          "name",
+          "priceKrw",
+          "priceUsdApprox",
+          "discountRatePct",
+          "isPlusDelivery",
+          "productUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "id": { "label": "Item No", "format": "number" },
+          "brand": { "label": "Brand", "format": "text" },
+          "name": { "label": "Product Name", "format": "text" },
+          "priceKrw": { "label": "Price (KRW)", "format": "number" },
+          "priceUsdApprox": { "label": "Price (USD)", "format": "number" },
+          "discountRatePct": { "label": "Discount %", "format": "number" },
+          "isPlusDelivery": { "label": "Plus Delivery", "format": "boolean" },
+          "productUrl": { "label": "URL", "format": "link" }
+        }
+      }
+    }
+  }
+}

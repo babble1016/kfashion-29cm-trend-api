@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "kfashion-29cm-trend-api",
+  "title": "29CM Korea Fashion & Lifestyle Search API (MCP Ready)",
+  "description": "Search curated Korean fashion & lifestyle products on 29CM via clean JSON. Ready for Claude, ChatGPT, and Cursor via Apify MCP.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
